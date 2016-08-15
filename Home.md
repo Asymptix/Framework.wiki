@@ -8,7 +8,7 @@ Welcome to the Asymptix PHP framework developers wiki!
 * Database ORM
 * UI
 * Tools
-  * Logs and OutputStream
+  * [Logs and OutputStream](https://github.com/Asymptix/Framework/blob/master/docs/guide/en/logs-and-output-stream.md)
   * GEO
     * LocationDetector
   
