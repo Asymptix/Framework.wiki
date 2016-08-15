@@ -16,6 +16,6 @@ Welcome to the Asymptix PHP framework developers wiki!
   
 
 # Misc
-* Requirements
-* Identity
-* License
+* [Requirements](https://github.com/Asymptix/Framework#requirements)
+* [Identity](https://github.com/Asymptix/Framework#identity)
+* [License](https://github.com/Asymptix/Framework/blob/master/LICENSE)
