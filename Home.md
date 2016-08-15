@@ -8,6 +8,8 @@ Welcome to the Asymptix PHP framework developers wiki!
 * [Database (ORM)](https://github.com/Asymptix/Framework/blob/master/docs/guide/en/database-orm.md)
 * UI
 * Tools
+  * Generators
+    * Bean class generator
   * [Logs and OutputStream](https://github.com/Asymptix/Framework/blob/master/docs/guide/en/logs-and-output-stream.md)
   * GEO
     * LocationDetector
